@@ -1,0 +1,1 @@
+Also how to edit/add teams
