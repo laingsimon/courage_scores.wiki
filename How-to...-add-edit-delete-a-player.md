@@ -6,7 +6,7 @@ To add a new date to a season, for regular league fixtures or a tournament match
 1. Select the _appropriate division_
 1. Select the _appropriate season_
 1. Select the **Players** tab
-1. Click the _edit_ (pencil) to edit an existing player
-1. Click the _delete_ (bin) to delete a player
+1. Click the <kbd>✏️</kbd> to edit an existing player
+1. Click the <kbd>🗑️</kbd> to delete a player
 
 To add a player add the player to a score card when entering the results of a fixture.
