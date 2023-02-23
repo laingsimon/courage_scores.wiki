@@ -1,1 +1,12 @@
-Also how to edit/add teams
+To add a new date to a season, for regular league fixtures or a tournament match, follow these steps.
+
+> To perform this action you'll need the _Manage Players_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
+
+1. [Login](https://couragescores.azurewebsites.net/data/api/Account/Login/)
+1. Select the _appropriate division_
+1. Select the _appropriate season_
+1. Select the **Players** tab
+1. Click the _edit_ (pencil) to edit an existing player
+1. Click the _delete_ (bin) to delete a player
+
+To add a player add the player to a score card when entering the results of a fixture.
