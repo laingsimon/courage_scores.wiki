@@ -1,0 +1,1 @@
+Steps to follow to propose games (for the teams) in a new season
