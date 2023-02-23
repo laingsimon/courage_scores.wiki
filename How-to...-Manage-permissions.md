@@ -1,0 +1,1 @@
+To grant others access to run reports, upload scores, etc.
