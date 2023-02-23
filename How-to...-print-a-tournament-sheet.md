@@ -1,0 +1,1 @@
+Show players can record on-the-night results
