@@ -16,6 +16,19 @@ To upload the results of a fixture follow the steps below.
 
 The results are immediately visible on the website. 
 
-Toggle the Postponed option to highlight that the results aren't yet available. Results will shows as P-P on the fixtures list.
+Toggle the **Postponed** option to highlight that the results aren't yet available. Results will shows as P-P on the fixtures list.
 
 ## Tournament fixtures
+1. [Login](https://couragescores.azurewebsites.net/data/api/Account/Login/)
+1. Select the _appropriate division_
+1. Select the _appropriate season_
+1. Select the **Fixtures** tab
+1. Select the appropriate tournament fixture
+1. Select the sides/players who played each other per round. Enter the scores as appropriate.
+  1. The system will present the next round once the round is complete.
+  1. A round is complete once all scores are recorded.
+1. Press <kbd>Save</kbd>
+
+The results are immediately visible on the website. 
+
+The system will highlight the winning side per leg in green and the overall winning side in green once the final scores are recorded
