@@ -37,8 +37,9 @@ Export any data from the site as-is
 ### Import data (restore)
 Import/Restore any data from the site (potentially replacing existing data)
 
-### Input results
-Not used, yet.
+### ~~Input results~~
+~~Allow users with this permission to enter scores for their team to then be moderated and promoted to actual results.~~
+~~Not currently used.~~
 
 ### View exceptions
 View the details of any exceptions recorded to the site
