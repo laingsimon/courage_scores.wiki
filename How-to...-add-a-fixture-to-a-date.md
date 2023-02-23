@@ -1,0 +1,1 @@
+Bespoke/ad-hoc fixtures, not related to proposal of games
