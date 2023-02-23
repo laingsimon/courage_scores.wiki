@@ -2,7 +2,7 @@ To upload the results of a fixture follow the steps below.
 
 > To perform this action you'll need the _Manage Scores_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
-## league fixtures 
+## League fixtures 
 
 1. [Login](https://couragescores.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
@@ -12,11 +12,10 @@ To upload the results of a fixture follow the steps below.
 1. Select the player/s for each leg and enter the scores
 1. Enter the man of the match values (if known)
 1. Enter any hi checks and 180s
-1. Press save
+1. Press <kbd>Save</kbd>
 
-The results are immediately visible on th website.
+The results are immediately visible on the website. 
 
+Toggle the Postponed option to highlight that the results aren't yet available. Results will shows as P-P on the fixtures list.
 
-Regular fixtures
-Postponed fixtures
-Tournament fixtures
+## Tournament fixtures
