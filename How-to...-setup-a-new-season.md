@@ -2,7 +2,7 @@ To setup a new season follow the steps below.
 
 > To perform this action you'll need the _Manage Seasons_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
-1. [Login](https://couragescores.azurewebsites.net/data/api/Account/Login/)
+1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
 1. Click the drop down next to the season name
 1. Click ➕ New Season
