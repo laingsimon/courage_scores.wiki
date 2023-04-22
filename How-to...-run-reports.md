@@ -2,7 +2,7 @@ To see the results from all League fixtures and collate seasonal statistics foll
 
 > To perform this action you'll need the _Run Reports_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
-1. [Login](https://couragescores.azurewebsites.net/data/api/Account/Login/)
+1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
 1. Select the _appropriate season_
 1. Select the **Reports** tab
