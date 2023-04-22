@@ -10,7 +10,7 @@ Tournament fixtures can only be added to dates without league fixtures defined.
 1. Select the **Fixtures** tab
 1. Find the appropriate date, or select the date from the input at the foot of the page
 1. Select a venue from the drop down
-1. Click <kbd>Reserve</kbd>
+1. Click <kbd>➕</kbd>
 
 The tournament fixture will be editable immediately. Click on the fixture to add any sides/players.
 
