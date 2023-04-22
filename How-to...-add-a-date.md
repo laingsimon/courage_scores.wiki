@@ -18,6 +18,6 @@ Once you have pressed completed one of the actions above (6.i - 6.iv) the page w
 Note:
 - Tournament venues _can_ be selected more than once
 - League fixtures can only be selected once (one home leg, one away leg)
-- "Knockout fixtures" represent qualifiers for the knockout tournaments
-- Changes are only applied once you click <kbd>💾</kbd>/<kbd>Reserve</kbd>, etc. Changes are live immediately.
+- "Qualifiers" represent knockout fixtures (round 1/subsid/final)
+- Changes are only applied once you click <kbd>💾</kbd>/<kbd>➕</kbd>, etc. Changes are live immediately.
 - Any changes can be undone by clicking on the respective <kbd>🗑️</kbd> button
