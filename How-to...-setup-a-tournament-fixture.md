@@ -4,7 +4,7 @@ To upload the results of a fixture follow the steps below.
 
 Tournament fixtures can only be added to dates without league fixtures defined.
 
-1. [Login](https://couragescores.azurewebsites.net/data/api/Account/Login/)
+1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
 1. Select the _appropriate season_
 1. Select the **Fixtures** tab
