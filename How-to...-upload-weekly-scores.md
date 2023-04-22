@@ -4,7 +4,7 @@ To upload the results of a fixture follow the steps below.
 
 ## League fixtures 
 
-1. [Login](https://couragescores.azurewebsites.net/data/api/Account/Login/)
+1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
 1. Select the _appropriate season_
 1. Select the **Fixtures** tab
@@ -19,7 +19,7 @@ The results are immediately visible on the website.
 Toggle the **Postponed** option to highlight that the results aren't yet available. Results will shows as P-P on the fixtures list.
 
 ## Tournament fixtures
-1. [Login](https://couragescores.azurewebsites.net/data/api/Account/Login/)
+1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
 1. Select the _appropriate season_
 1. Select the **Fixtures** tab
