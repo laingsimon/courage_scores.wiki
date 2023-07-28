@@ -24,7 +24,7 @@ Return a version of the site that:
 - opens all links in a new window
 
 ### `?controls=false`
-Hide the division controls and filters from the page
+Hide the division and season selection controls and fixture filters from the page.
 
 
 ## Fixture filters
