@@ -15,7 +15,7 @@ Both `view` and `season name` are optional.
 
 Parameters for the URLs above are divided into 2 sections, global parameters and fixture filters
 
-## global parameters
+## Global parameters
 These parameters work for any address:
 
 ### `?embed=true`
@@ -27,7 +27,7 @@ Return a version of the site that:
 Hide the division controls and filters from the page
 
 
-## fixture specific parameters
+## Fixture filters
 ### `?date=<date>`
 Only show fixtures for the given `<date>`. `<date>` can be a month or a day for example
 - `?date=2023-07` - any fixture in july
