@@ -40,25 +40,45 @@ Only show fixtures for the given `<date>`. `<date>` can be a month or a day for 
 ```
 
 `<date>` can also be any of the following values:
-- past
-- future
-- prev-and-next
+- `past` any future dates, including today
+- `future` any past dates, including today 
+- ~prev-and-next` the last fixture date and  the next one (possibly today)
+
+E.g.
+`?date=past,2023-05-04`
 
 Would return any fixtures from July or August 2023
 
-### `?type=<note>`
-Type can be any one of the following values:
-- league
-- qualifier
-- tournament
+### `?type=<type>`
+`<type>` can be any one of the following values:
+- `league` any league fixtures
+- `qualifier` any knockout fixtures
+- `tournament` any tournaments
 
-### `?note=<type>`
+E.g.
+`?type=league`
+
+### `?note=<note>`
 Only show dates, and their fixtures, where a note is present and starts with `<note>`
 
-If `<note>` is `only-with-fixtures` then the date will be hidden if there are no fixtures that match the other filters.
+Use `?note=only-with-fixtures` to hide any notes where there are no fixtures, or other filters exclude them.
 
 ### `?team=<team>`
+Only show fixtures where the home team or away team is `<team>`.
+
+Will also show any tournament where `<team>` is selected to play.
+
+E.g.
+`?team=Riverside`
 
 ### `#show-who-is-playing`
+Show who is playing per tournament fixture. This will expand all tournaments that match other filters.
 
 ### `not(...)`
+Any of the filters above, which start with `?` can be combined with `not(...)` to invert the filter. For example the following can be used:
+
+```
+type=not(league)&date=not(past)
+```
+
+Will show any fixtures that are not in the past and are not league fixtures.
