@@ -39,14 +39,26 @@ Only show fixtures for the given `<date>`. `<date>` can be a month or a day for 
 ?date=2023-07,2023-07
 ```
 
+`<date>` can also be any of the following values:
+- past
+- future
+- prev-and-next
+
 Would return any fixtures from July or August 2023
 
-### `?type=<type>`
+### `?type=<note>`
+Type can be any one of the following values:
+- league
+- qualifier
+- tournament
 
 ### `?note=<type>`
+Only show dates, and their fixtures, where a note is present and starts with `<note>`
+
+If `<note>` is `only-with-fixtures` then the date will be hidden if there are no fixtures that match the other filters.
 
 ### `?team=<team>`
 
 ### `#show-who-is-playing`
 
-
+### `not(...)`
