@@ -33,4 +33,20 @@ Only show fixtures for the given `<date>`. `<date>` can be a month or a day for 
 - `?date=2023-07` - any fixture in july
 - `?date=2023-07-03` - any fixture on 3rd july
 
+`<date>` can be repeated, separated with a comma, for example
+
+```
+?date=2023-07,2023-07
+```
+
+Would return any fixtures from July or August 2023
+
+### `?type=<type>`
+
+### `?note=<type>`
+
+### `?team=<team>`
+
+### `#show-who-is-playing`
+
 
