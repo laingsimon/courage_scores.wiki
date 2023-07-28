@@ -42,7 +42,7 @@ Only show fixtures for the given `<date>`. `<date>` can be a month or a day for 
 `<date>` can also be any of the following values:
 - `past` any future dates, including today
 - `future` any past dates, including today 
-- ~prev-and-next` the last fixture date and  the next one (possibly today)
+- `prev-and-next` the last fixture date and  the next one (possibly today)
 
 E.g.
 `?date=past,2023-05-04`
