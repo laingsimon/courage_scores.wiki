@@ -31,7 +31,7 @@ Hide the division controls and filters from the page
 ### `?date=<date>`
 Only show fixtures for the given `<date>`. `<date>` can be a month or a day for example
 - `?date=2023-07` - any fixture in july
-- `?date=2023-07-03` - any fixture on 3rd july
+- `?date=2023-07-03` - any fixture on 3rd July
 
 `<date>` can be repeated, separated with a comma, for example
 
@@ -47,7 +47,7 @@ Only show fixtures for the given `<date>`. `<date>` can be a month or a day for 
 E.g.
 `?date=past,2023-05-04`
 
-Would return any fixtures from July or August 2023
+Would return any fixtures from July **or** August 2023
 
 ### `?type=<type>`
 `<type>` can be any one of the following values:
