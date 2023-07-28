@@ -28,6 +28,8 @@ Hide the division controls and filters from the page
 
 
 ## Fixture filters
+The following parameters filter fixtures, and only work where `view` is `fixtures`
+
 ### `?date=<date>`
 Only show fixtures for the given `<date>`. `<date>` can be a month or a day for example
 - `?date=2023-07` - any fixture in july
