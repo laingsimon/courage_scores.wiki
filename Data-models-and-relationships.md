@@ -1,6 +1,9 @@
 Below are the diagrams for the different Cosmos (data) models within the database
 Any model not mentioned has no relationships via another model, however they may be related via ids.
 
+# Legend
+![Legend](cosmos/legend.png)
+
 ## Game
 ### Model
 ![Game](cosmos/Game.png)
@@ -31,12 +34,6 @@ Any model not mentioned has no relationships via another model, however they may
 ### Dto
 ![TeamDto](dtos/TeamDto.png)
 
-## League
-### Model
-![League](cosmos/League.png)
-### Dto
-![LeagueDto](dtos/LeagueDto.png)
-
 ## User
 ### Model
 ![User](cosmos/User.png)
@@ -46,4 +43,5 @@ Any model not mentioned has no relationships via another model, however they may
 ---
 
 ### Division Data (dto)
+> Used for the Team & Players tables as well as the fixtures list
 ![DivisionDataDto](dtos/DivisionDataDto.png)

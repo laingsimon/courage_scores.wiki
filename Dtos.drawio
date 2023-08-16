@@ -1,1 +1,429 @@
-<mxfile host="app.diagrams.net" modified="2023-08-16T07:16:38.456Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36" etag="ceVuQ8sXZ7cCYCqLK17F" version="20.3.6" type="device"><diagram id="lz0BNY_gDXu1zHj6G97i" name="Page-1">5V1tc5s4EP41nrn7kA6IV39M4qbXmbaXidPr9aNiFKMrRj6QE7u//iQQxrDE4aYJUvBMZwoCFHh2tfvsaiVPnMvV9kOG1/FnFpFkgqxoO3FmE4RsF6GJ/GdFO9USTv2yZZnRSLXVDXP6k6hGS7VuaETyxo2csYTTdbNxwdKULHijDWcZe2zeds+S5l9d4yUBDfMFTmDrNxrxuGwNUVC3/0HoMq7+su1PyysrXN2sviSPccQeD5qc9xPnMmOMl0er7SVJJHoVLuVzV09c3b9YRlLe54EZ+nZzeRGvztn04evHv9jHH8HdmfqMB5xsqg8OrVy9MN9VKGRsk0ZEdmRNnAuW8ZgtWYqTT4ytRaMtGv8hnO+U/PCGM9EU81WirpI0OpfSEKfvb1Y43ZVtVzRJVKfl3yQREEf9faopZ5tsQY58VKUnOFsSfuQ+Zy8Fob+ErQjPduK5jCSY04fme2ClR8v9fTXU4kCh/T+QnwLkY9Gz6Ao/4t2JCMDTKYDKwhxKgJ4tYrL4cSoDwNeKvw3wFzZT4A/Rl6DM1WnKUvHfxTgF4moVCJDHB7wiMwHc8dHwGFNO5mtcIPAoeEATaNUryTjZHgcSfrh6wFNDVZGIUJ0+1g7ZrrxsfOCMfeu1kHJOSHWnPXXXRlqV1wMiyQvmODqBoL7y0GpMEPSu9zTLuXwBCffQclFd6pfKVKtUoOGKqYyeulnPyYwVpNV2IRdIpTMKOxlx2FqJKQLSuBUflgoulHJjGJHXYERuoJsSQcMiobpO8I5kJgDmhk0OuUdHG2IhQGxdoPXWg0+35yDXmn1BPkA/X7BseL7YyUsinMdF/7Ye0SCtiRnoDaUp+SwDLBMsyd4iKEvi6TYkMPKReN0SvDIRrjPteMGh/4VxfJcY5K3aoNna/bsN3RUWHd0NbS8HSHi8kQAbCuQEPFhv4ZQTdNqyUcdiCGM8mYNaUcRUu5WB85FPkeK3b2f6sjG90bAN6VitynMaGREOtzXZ0a/JkGXUsJlDNNrAGTC3AifGa+BuJDwm4GY7Tdx8Szdu1Tcc4JaSrVn5dgFutvtbnrzzqtPv+2fFyWx7eOds99psovfc1q9m7YtHBTaytGN/w5rRlOcHPV/LhoPBabeUzGlV+Dx3//T4/fb06P3ioHzjWin3n/4LegqpkQq/jLSPzTjMcTqGeTDoMIfR/hzvll1Y5TFey0PxtThJSMKWGV4JWNYko+JlSNa+dl1feA7ae7olVbWeDUzHCwDvuq20ga3dwEJuekNExCU+ey4Dr/P8O9t8YKOThGc3JdEZJQw6Bhzo6hKyHGGIgPr6J8fqFuFAqQhI2Z4cGX4ivuPiLhNHS3n0W74mC4oTmgupIEvZst+1G37UVPppl/kJvCGVvmPq/kjB6JvX/crTPq/7SKfuO9AflxkL0SZHQHbKktGaIK1e80Ayn0gnUdKd3e80LsPO3kNuw+Ni8cT4tBf11V6tabfqNZvae8lWa8IpZ1nhWE1QZrelzKH2TIgDM5YCujKmnJN/NyRdGIGc1wrXDTADMGkpkLuVlsAEwHzXOFWDzHdGH2hOWWoCYKhd9GRpn0d2YewWKcRG6Gzc3lRJa1mwC6nSnODcDCX2m1bSAB0OoG9OCF6KY2Td0y3faJiFH0CX+85XBk/IcxhdDqD35/vE8kmLRWvBZQDj5JTxkx4nnt4qSzhOKupyVdqwGeZG8GRQDDftmoVxhkzGuZD37etUrHsmkz954UBHqN5eT/V2Q63qDe2NrIg1h9YAbo608xq3oyi+wGuMVjroq8Z6rTRMzJlS2N3m5QboLyyJlWCZU03gucaNeQ/GMiOOx72+8binNYbxIDcbrSHuLxKt8YsHUySfipjfBLvSNsWO9ipOD6b5jE6MGoAYnN83mKzuZ3304QUJ/kHc+oWZEbt6Vp/YdVjgIMs/XyxInpuAF1C0PWXShxek4LjAa2hfPOhCKy/s65a1TpN7kPJ/zc0g+22nbIAmw6zV+ZqKrgq4rJXcvVMmsLBcLqAEKDhnLPfabKPJ5dqCBmQ4octUHC8EPkXhqkSPLnByri6saBQlxaAgOf0pK76VLFQdvOjXu5h4M9mXGAd5XdOa84z9IJcsYVk9Du7FIGg1vYIBOrM7JpmR1SE257XE5sMQjYuwdoSxgN83FvC1hmc+DM/UtJ9ojPAoZzV6i8bVWvTnQ3Iz2gWk/UeL1hSm37FQXcvcyKD8qb9wtC5U92FaYx+nY46N4FHoXYtJhdoL5fyn0xumpOeNxC2ESY6cpstEesyrNabSTF/xjK6TUfrQvlOnIdJqE2BmpVJuc6ZSoHojS/ui/wBa0xFPpvh9p1B9rcWNPszfHLo4g5KsYNOnamNQbXUuPswYmJTGdwPvecSmQwIWQGUrV+kZQHVfcOgHds+hH2jNDgZQfXUslhw08OgvGq31WSF0lYzHxbLJuoS6vVgYy80rcizHk4WjKNOQhH99t9pbgOGvJsHUo61dQYKg5Yambstalm+mHmvpwQvsEBI8HVxVM3wG+B4wsxd2bWw5qLcOofN5pGk6/BrkYQ2e03e8aPVFYUcabJw/UNFfIC+yqxIwYGFrw5I6CBzKgMEsxz47tF+KUpkywjFNjJh7b1s0ZHXki9CwATVM57dcgSnptgC1gzdPd/AWQIvzVsALta/wCCEJ+VPyUwOZSOC1CVvXbxsMix4C6JWpw2uS3bNMeCBDluA7bZOnPYcYHts49Kn9Vt/0BmOh18Pv2O6gQoCJg7ELwe0zEl5ICOK0/t3bknXVPx/svP8P</diagram></mxfile>
+<mxfile host="app.diagrams.net" modified="2023-08-16T08:40:37.242Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36" etag="jzYjBAHgTQwSruns6-NW" version="21.6.8" type="device">
+  <diagram id="lz0BNY_gDXu1zHj6G97i" name="Page-1">
+    <mxGraphModel dx="2261" dy="2057" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-7" value="180s" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-1" target="D2WRCBhmAo9vUIVoIk7b-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-9" value="home/away" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-1" target="D2WRCBhmAo9vUIVoIk7b-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-10" value="hi-checks" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-1" target="D2WRCBhmAo9vUIVoIk7b-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-11" value="matches" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-1" target="D2WRCBhmAo9vUIVoIk7b-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-1" value="GameDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="50" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-13" value="matches" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-19" target="D2WRCBhmAo9vUIVoIk7b-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-15" value="sides" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-2" target="D2WRCBhmAo9vUIVoIk7b-14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-20" value="first round" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-2" target="D2WRCBhmAo9vUIVoIk7b-19" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-23" value="hi checks" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-2" target="D2WRCBhmAo9vUIVoIk7b-22" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-24" value="180s" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-2" target="D2WRCBhmAo9vUIVoIk7b-16" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-2" value="TournamentGameDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="62.5" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-3" value="GamePlayerDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="480" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-8" value="players" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-4" target="D2WRCBhmAo9vUIVoIk7b-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-26" value="scores" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-4" target="D2WRCBhmAo9vUIVoIk7b-25" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-4" value="GameMatchDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="260" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-5" value="GameTeamDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="260" y="-50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-6" value="NotablePlayerDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="260" y="170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-18" value="a/b" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-12" target="D2WRCBhmAo9vUIVoIk7b-14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-28" value="scores" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;strokeColor=#0000FF;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-12" target="D2WRCBhmAo9vUIVoIk7b-27" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-12" value="TournamentMatchDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="332.5" y="540" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-17" value="players" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-14" target="D2WRCBhmAo9vUIVoIk7b-16" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-43" value="team" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#0000FF;endArrow=none;endFill=0;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-14" target="B6_kNUDj_wRXMnVV5xPj-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-14" value="TournamentSideDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="332.5" y="440" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-41" value="division" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeColor=#0000FF;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-16" target="B6_kNUDj_wRXMnVV5xPj-39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="397.5" y="310" />
+              <mxPoint x="70.5" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-16" value="TournamentPlayerDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="332.5" y="330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-8" value="sides" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-19" target="D2WRCBhmAo9vUIVoIk7b-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-19" value="TournamentRoundDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="142.5" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-21" value="next round" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-19" target="D2WRCBhmAo9vUIVoIk7b-19" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="322.5" y="680" />
+              <mxPoint x="322.5" y="740" />
+              <mxPoint x="202.5" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-22" value="NotableTournamentPlayerDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="147.5" y="330" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-25" value="ScoreAsYouGoDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="440" y="-10" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-27" value="RecordedScoreAsYouGoDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="547.5" y="540" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-31" value="legs" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-29" target="D2WRCBhmAo9vUIVoIk7b-30" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-45" value="reverse lookup to tournament match" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=#0000FF;dashed=1;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-29" target="B6_kNUDj_wRXMnVV5xPj-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-29" value="RecordedScoreAsYouGoDto&lt;br&gt;(specialised ScoreAsYouGoDto)" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="910" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-33" value="home/away" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-30" target="D2WRCBhmAo9vUIVoIk7b-32" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-35" value="player order" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-30" target="D2WRCBhmAo9vUIVoIk7b-34" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-30" value="LegDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="260" y="910" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-37" value="throws" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-32" target="D2WRCBhmAo9vUIVoIk7b-36" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-32" value="LegCompetitorScoreDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="430" y="800" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-34" value="LegPlayerSequenceDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="515" y="910" width="145" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-36" value="LegThrowDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="640" y="800" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-41" value="divisions" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-40" target="B6_kNUDj_wRXMnVV5xPj-11" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="1310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-40" value="SeasonDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="65" y="1280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-72" value="league fixtures" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-44" target="D2WRCBhmAo9vUIVoIk7b-71" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-74" value="tournaments" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-44" target="D2WRCBhmAo9vUIVoIk7b-73" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-75" value="notes" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-44" target="D2WRCBhmAo9vUIVoIk7b-55" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-44" value="DivisionFixtureDateDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="247.5" y="1806" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-49" value="players for season" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-45" target="D2WRCBhmAo9vUIVoIk7b-48" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-49" value="season" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=#0000FF;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-45" target="B6_kNUDj_wRXMnVV5xPj-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-45" value="TeamSeasonDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="277.5" y="1170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-46" value="seasons" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-47" target="D2WRCBhmAo9vUIVoIk7b-45" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-47" value="TeamDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="62.5" y="1170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-48" value="TeamPlayerDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="537.5" y="1170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-55" value="FixtureDateNoteDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="487.5" y="1806" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-56" value="AccessDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="277.5" y="1400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-57" value="access" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-58" target="D2WRCBhmAo9vUIVoIk7b-56" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-47" value="team" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;strokeColor=#0000FF;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-58" target="B6_kNUDj_wRXMnVV5xPj-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-58" value="UserDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="62.5" y="1400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-62" value="teams" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-60" target="D2WRCBhmAo9vUIVoIk7b-61" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-64" value="fixture dates" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-60" target="D2WRCBhmAo9vUIVoIk7b-44" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-66" value="players" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-60" target="D2WRCBhmAo9vUIVoIk7b-65" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-68" value="season" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-60" target="D2WRCBhmAo9vUIVoIk7b-67" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-60" value="DivisionDataDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1686" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-61" value="DivisionTeamDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="1686" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-83" value="singles/pairs/triples" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-65" target="D2WRCBhmAo9vUIVoIk7b-82" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-24" value="team" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0000FF;endArrow=none;endFill=0;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-65" target="B6_kNUDj_wRXMnVV5xPj-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-26" value="playing in fixtures" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0000FF;endArrow=ERmany;endFill=0;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-65" target="B6_kNUDj_wRXMnVV5xPj-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-65" value="DivisionPlayerDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="1956" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-70" value="divisions" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-67" target="B6_kNUDj_wRXMnVV5xPj-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-67" value="DivisionDataSeasonDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="247.5" y="1600" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-77" value="home" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-71" target="D2WRCBhmAo9vUIVoIk7b-76" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-79" value="away" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-71" target="D2WRCBhmAo9vUIVoIk7b-78" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-80" value="other fixtures&lt;br&gt;at same address" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-71" target="D2WRCBhmAo9vUIVoIk7b-81" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="757.5" y="1816" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-71" value="DivisionFixtureDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="487.5" y="1726" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-87" value="winner" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-73" target="D2WRCBhmAo9vUIVoIk7b-86" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-88" value="sides" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" parent="1" source="D2WRCBhmAo9vUIVoIk7b-73" target="D2WRCBhmAo9vUIVoIk7b-89" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="797.5" y="1996" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-28" value="season" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0000FF;endArrow=none;endFill=0;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-73" target="B6_kNUDj_wRXMnVV5xPj-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-73" value="DivisionTournamentFixtureDetailsDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="487.5" y="1886" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-76" value="DivisionFixtureTeamDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="707.5" y="1630" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-78" value="DivisionFixtureTeamDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="707.5" y="1706" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-14" value="home/away" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-81" target="B6_kNUDj_wRXMnVV5xPj-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-32" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0000FF;endArrow=none;endFill=0;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-81" target="B6_kNUDj_wRXMnVV5xPj-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-81" value="OtherDivisionFixtureDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="737.5" y="1796" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-82" value="PlayerPerformanceDto" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="377.5" y="1956" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-86" value="TournamentSideDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="837.5" y="1886" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D2WRCBhmAo9vUIVoIk7b-89" value="TournamentSideDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="827.5" y="1966" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-1" value="DivisionDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="447.5" y="1600" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-2" value="home team submission" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;endFill=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="140" as="sourcePoint" />
+            <mxPoint x="135" y="140" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="155" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-3" value="away team submission" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" y="140" as="targetPoint" />
+            <mxPoint x="105" y="140" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="65" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-4" value="GameMatchOptionDto" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="-150" width="145" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-5" value="match options" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-1" target="B6_kNUDj_wRXMnVV5xPj-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="168" y="90" as="sourcePoint" />
+            <mxPoint x="282" y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-6" value="match options" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" edge="1" parent="1" target="B6_kNUDj_wRXMnVV5xPj-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="262.5" y="672" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-7" value="GameMatchOptionDto" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="367.5" y="620" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-11" value="DivisionDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-13" value="GameTeamDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="957.5" y="1796" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-17" value="Legend" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="449" y="-330" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-18" value="Model described&lt;br&gt;elsewhere in this diagram" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="-280" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-19" value="Model" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="-280" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-20" value="Relation&lt;br&gt;via ID" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=#0000FF;fontColor=#0000FF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="531.5" y="-250.5" as="sourcePoint" />
+            <mxPoint x="433.5" y="-250.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-21" value="Optional&lt;br&gt;Relation" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="-250.5" as="sourcePoint" />
+            <mxPoint x="660" y="-250.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-22" value="One to Many&lt;br&gt;Relation" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="695" y="-250" as="sourcePoint" />
+            <mxPoint x="785" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-23" value="TeamDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="261.5" y="2056" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-25" value="GameDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="67.5" y="2096" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-27" value="SeasonDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="512.5" y="2046" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-29" value="players" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0000FF;endArrow=ERmany;endFill=0;" edge="1" parent="1" target="B6_kNUDj_wRXMnVV5xPj-30" source="D2WRCBhmAo9vUIVoIk7b-73">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="749.5" y="1956" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-30" value="TeamPlayerDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="667.5" y="2056" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-31" value="DivisionDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="957.5" y="1706" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-33" value="division" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=#0000FF;" edge="1" parent="1" target="B6_kNUDj_wRXMnVV5xPj-35">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="97" y="80" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-34" value="season" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=#0000FF;" edge="1" parent="1" target="B6_kNUDj_wRXMnVV5xPj-36">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="79" y="80" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-35" value="DivisionDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="-140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-36" value="SeasonDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-50" y="-140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-37" value="division" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=#0000FF;dashed=1;" edge="1" parent="1" target="B6_kNUDj_wRXMnVV5xPj-39">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="91" y="520" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-38" value="season" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=#0000FF;" edge="1" parent="1" target="B6_kNUDj_wRXMnVV5xPj-40">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="72" y="520" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-39" value="DivisionDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-40" value="SeasonDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-110" y="330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-42" value="TeamDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="552.5" y="440" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-44" value="TournamentMatchDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="800" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-46" value="TeamDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="271.5" y="1480" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-48" value="SeasonDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="527.5" y="1090" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-50" value="DivisionDto" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="532.5" y="1000" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B6_kNUDj_wRXMnVV5xPj-51" value="division" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=#0000FF;" edge="1" parent="1" source="D2WRCBhmAo9vUIVoIk7b-45" target="B6_kNUDj_wRXMnVV5xPj-50">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="408" y="1191" as="sourcePoint" />
+            <mxPoint x="542" y="1148" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
