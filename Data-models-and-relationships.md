@@ -3,7 +3,7 @@ Any model not mentioned has no relationships via another model, however they may
 
 ### Game
 ![Game](cosmos/Game.png)
-![GameDto](cosmos/GameDto.png)
+![GameDto](dtos/GameDto.png)
 
 ### TournamentGame
 ![TournamentGame](cosmos/TournamentGame.png)
