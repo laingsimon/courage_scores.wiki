@@ -9,7 +9,10 @@ Users must login to the site first, to then be granted permissions.
 Manage the details of divisions [Create/Edit/Delete]
 
 ### Manage games
-Manage the details of any type of fixture [Create/Edit/Delete]
+Manage the details of any league and knockout fixtures [Create/Edit/Delete]
+
+### Manage tournaments
+Manage the details of any tournament or super league fixture [Create/Edit/Delete]
 
 ### Manage fixture/date notes
 Manage the details of the notes for a date [Create/Edit/Delete]
@@ -43,3 +46,13 @@ Import/Restore any data from the site (potentially replacing existing data)
 
 ### View exceptions
 View the details of any exceptions recorded to the site
+
+### Record scores as you go
+Allow scores to be recorded as the match is played, required for super league live scoring
+
+### Run health checks
+Allow health checks for a season to be executed
+Required for the creation of new seasons
+
+### Manage season templates
+Manage the details of any season creation template [Create/Edit/Delete]
