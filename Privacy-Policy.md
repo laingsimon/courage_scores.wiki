@@ -1,1 +1,0 @@
-Privacy policy for the application
