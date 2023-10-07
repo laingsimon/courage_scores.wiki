@@ -60,10 +60,10 @@ Would return any fixtures from July **or** August 2023
 E.g.
 `?type=league`
 
-### `?note=<note>`
+### `?notes=<note>`
 Only show dates, and their fixtures, where a note is present and starts with `<note>`
 
-Use `?note=only-with-fixtures` to hide any notes where there are no fixtures, or other filters exclude them.
+Use `?notes=only-with-fixtures` to hide any notes where there are no fixtures, or other filters exclude them.
 
 ### `?team=<team>`
 Only show fixtures where the home team or away team is `<team>`.
