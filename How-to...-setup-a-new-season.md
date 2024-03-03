@@ -11,4 +11,17 @@ To setup a new season follow the steps below.
 1. Press <kbd>Create Season</kbd> to create the season
 
 ### Proposing the games
-~~For now needs to be done manually pending an update~~
+1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
+1. Add any teams to the season as required
+   1. Ensure that each team that share a venue have their addresses set to be the same
+1. Add notes to any dates where fixtures should NOT be created
+1. Click <kbd>🗓️ Create Fixtures</kbd>
+1. Select a template that matches the appropriate number of divisions
+1. Click <kbd>Next</kbd>
+   1. The system will propose the fixtures for the season and show them for review
+1. Click <kbd>Next</kbd>
+   1. Review the proposed fixtures. The proposed fixtures are only visible on to you.
+   1. The fixtures may differ if you run these steps again
+1. Click <kbd>Next</kbd> to save all the fixtures
+   1. Ensure you remain connected to the internet as the fixtures are created
+   1. Once complete the fixtures will be immediately visible on the website
