@@ -27,6 +27,7 @@ Toggle the **Postponed** option to highlight that the results aren't yet availab
 1. Select the sides/players who played each other per round. Enter the scores as appropriate.
   1. The system will present the next round once the round is complete.
   1. A round is complete once all scores are recorded.
+1. Tap on **180s** and **hi-checks** to add them as appropriate
 1. Press <kbd>Save</kbd>
 
 The results are immediately visible on the website. 
