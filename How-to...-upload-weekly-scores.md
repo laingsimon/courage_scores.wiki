@@ -24,10 +24,12 @@ Toggle the **Postponed** option to highlight that the results aren't yet availab
 1. Select the _appropriate season_
 1. Select the **Fixtures** tab
 1. Select the appropriate tournament fixture
-1. Select the sides/players who played each other per round. Enter the scores as appropriate.
+   1. Tap on the heading to the layout to edit the details of the tournament
+   1. Tap on **Add a side** to add players, teams or pairs
+   1. Tap on each side in the print layout to select who is playing in each match and to record their score.
    1. The system will present the next round once the round is complete.
    1. A round is complete once all scores are recorded.
-1. Tap on **180s** and **hi-checks** to add them as appropriate
+   1. Tap on **180s** and **hi-checks** to add them as appropriate
 1. Press <kbd>Save</kbd>
 
 The results are immediately visible on the website. 
