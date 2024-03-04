@@ -2,8 +2,7 @@ To add a new date to a season, for regular league fixtures or a tournament match
 
 > To perform this action you'll need the _Manage Games_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/59a56f27-233d-4823-a05f-b53b4cd3049c)
-
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/044d3a63-061b-4eb8-9dcc-d3ecd79c39a0)
 
 1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
