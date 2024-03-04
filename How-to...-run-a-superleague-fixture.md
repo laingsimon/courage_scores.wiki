@@ -1,6 +1,6 @@
 To setup a superleague fixture and record the results follow the steps below
 
-> To perform this action you'll need the _Manage Tournament_ and _Record scores as you go_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
+> To perform this action you'll need the _Manage Tournament_ and _Record scores as they're played_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
 1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the "Super League" division
@@ -8,6 +8,7 @@ To setup a superleague fixture and record the results follow the steps below
 1. Select the **Fixtures** tab
 1. Find the appropriate date, or click <kbd>Add date</kbd> to add a new date 
 1. Click <kbd>➕</kbd> next to the appropriate tournament venue
+1. **If required, create multiple fixtures one per board.**
 
 The tournament will be setup as a league tournament initially, click on the heading and toggle the "Super league" option and press <kbd>Close</kbd>
 
@@ -19,8 +20,8 @@ The tournament will be setup as a league tournament initially, click on the head
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/d541de61-d1e0-4ffe-9811-bdc6fbb7acbf)
 - Enter the properties in the dialog as appropriate:
    - **Address** enter the address/venue
-   - **Type** can be left blank
-   - **Notes** enter any notes to include on the print out
+   - **Type** enter the number of the board if there are multiple boards
+   - **Notes** enter any notes to include on the print out, for example the name of the board
    - **Division** set to "Super League" (if available) - to ensure it doesn't appear on the league fixture list
    - **Best of** change to the appropriate number
    - **Host** enter the host team name
@@ -50,3 +51,17 @@ Click on 'Click to edit matches' to allow selection of the players:
 1. Press <kdb>Save</kdb> to ensure all the details are saved
 
 ### Record the results
+
+> To perform this action you'll need the _Record scores as they're played_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
+
+1. Using a tablet or mobile phone, login as an appropriate user
+1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
+1. For each match press the <kbd>📊</kbd> icon for the appropriate match
+
+Select the player who will play first
+
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/4c07ebd2-fe0a-4864-9b56-25c05aac7170)
+
+Enter each result as they're scored:
+
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/dd74fa14-1df3-4121-82ee-cbd7cc7c2ff3)
