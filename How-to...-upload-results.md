@@ -28,14 +28,15 @@ If required (and permitted) a photo can be captured/uploaded of the score card f
 1. Select the _appropriate season_
 1. Select the **Fixtures** tab
 1. Select the appropriate tournament fixture
-   1. Tap on the heading to the layout to edit the details of the tournament
-   1. Tap on **Add a side** to add players, teams or pairs
-   1. Tap on each side in the print layout to select who is playing in each match and to record their score.
-   1. The system will present the next round once the round is complete.
-   1. A round is complete once all scores are recorded.
-   1. Tap on **180s** and **hi-checks** to add them as appropriate
+
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/01d05b9e-47dd-4cad-b9ac-aee58219c2fd)
+
+1. Tap on the heading to the layout to edit the details of the tournament   (red border)
+   - For example best-of and whether the 180s and hi-checks count
+1. Tap on a side or **Add a side** to add players, teams or pairs    (amber border)
+    - Tap on a side and select 'No show on the night' to exclude them from the tournament
+1. Tap on each match to select who is playing and to record their score    (green border)
+1. Tap on **180s** and **hi-checks** to add them as appropriate    (purple border)
 1. Press <kbd>Save</kbd>
 
-The results are immediately visible on the website. 
-
-The system will highlight the winning side per leg in green and the overall winning side in green once the final scores are recorded
+The results are immediately visible on the website
