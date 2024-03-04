@@ -14,7 +14,13 @@ Tournament fixtures can only be added to dates without league fixtures defined.
 
 **Note:** Tournament fixtures can only be added to dates where there are no existing league fixtures.
 
-The tournament fixture will be editable immediately. Click on the fixture to add any sides/players.
+The tournament fixture will be editable immediately. Click on the fixture to edit the details and who's playing:
+
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/685f17d1-18cb-462a-8465-1f726df4d741)
+- Click on the heading to edit the tournament properties, venue, number of legs, etc.   (red border)
+- Click on "Add a side" to add sides to the tournament   (amber border)
+- Click on the team names (or mnemonics) to set or edit who is playing in each match (and their score)    (green border)
+- Click on 180s / Hi-checks to add as appropriate    (purple border)
 
 Tournament fixtures can have as many sides as desired. Each side can have as many players as required. A side can also be marked as a team only; having no players.
 
