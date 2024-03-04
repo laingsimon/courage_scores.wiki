@@ -22,8 +22,11 @@ The tournament fixture will be editable immediately. Click on the fixture to edi
 - Click on the team names (or mnemonics) to set or edit who is playing in each match (and their score)    (green border)
 - Click on 180s / Hi-checks to add as appropriate    (purple border)
 
-Tournament fixtures can have as many sides as desired. Each side can have as many players as required. A side can also be marked as a team only; having no players.
+When adding sides chose either a team or a selection on players.
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/9a5c7442-d120-403e-8078-2bb228ead846)
+- Select one player per-side for a singles tournament
+- Select two players per-side for a pairs tournament
+- Select a team for a team tournament (e.g. knockout)
+- You can edit/delete a side any time
 
-Sides can be created/updated any time.
-
-A manual data entry sheet can be printed by using the browser print option.
+The page can be printed for use on the night, or those permitted can enter the results as the games are played.
