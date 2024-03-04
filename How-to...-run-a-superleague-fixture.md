@@ -64,4 +64,16 @@ Select the player who will play first
 
 Enter each result as they're scored:
 
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/dd74fa14-1df3-4121-82ee-cbd7cc7c2ff3)
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/ec6dc5bb-53b9-4e2c-8072-5a60fc16801c)
+
+Press <kbd>Undo</kbd> if the score needs to be corrected, enter the correct score and number of darts again.
+
+#### Checkout
+
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/3c11a8a1-b7c9-48dc-8473-fd127265347e)
+
+1. Enter the score and press the appropriate button below:
+1. 📌 for a 1 dart checkout (game shot)
+   - e.g. 26 & 📌 for scoring D13 with the first dart
+1. 💥💥 for a 2 dart bust (enter the appropriate score also)
+   - e.g. 41 & 💥💥 for scoring 13 then 18
