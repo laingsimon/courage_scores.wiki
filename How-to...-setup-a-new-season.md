@@ -30,8 +30,9 @@ To setup a new season follow the steps below.
    1. The system will propose the fixtures for the season and show them for review
 1. Click <kbd>Next</kbd>
    1. Review the proposed fixtures. The proposed fixtures are only visible on to you.
-   1. The fixtures may differ if you run these steps again
+   1. If you restart the process the teams/fixtures may be assigned differently
 1. Click <kbd>Save all fixtures</kdb>
 1. Click <kbd>Next</kbd> to save all the fixtures
-   1. Ensure you remain connected to the internet as the fixtures are created
-   1. Once complete the fixtures will be immediately visible on the website
+   1. ⚠ Ensure you remain connected to the internet as the fixtures are created
+
+The fixtures will be visible on the website immediately.
