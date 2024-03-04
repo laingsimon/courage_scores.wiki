@@ -20,7 +20,8 @@ To upload the results of a fixture follow the steps below.
 The results are immediately visible on the website. 
 
 Toggle the **Postponed** option to highlight that the results aren't yet available. Results will shows as P-P on the fixtures list.
-If required (and permitted) a photo can be captured/uploaded of the score card for reference when recording the results in the future.
+
+If required (and permitted) a photo can be captured/uploaded of the score card for reference when entering the results in the future.
 
 ## Tournament fixtures
 1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
@@ -38,5 +39,7 @@ If required (and permitted) a photo can be captured/uploaded of the score card f
 1. Tap on each match to select who is playing and to record their score    (green border)
 1. Tap on **180s** and **hi-checks** to add them as appropriate    (purple border)
 1. Press <kbd>Save</kbd>
+
+If required (and permitted) a photo can be captured/uploaded for reference when entering the results in the future.
 
 The results are immediately visible on the website
