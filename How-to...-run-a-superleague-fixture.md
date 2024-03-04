@@ -10,7 +10,9 @@ To setup a superleague fixture and record the results follow the steps below
 1. Click <kbd>➕</kbd> next to the appropriate tournament venue
 
 The tournament will be setup as a league tournament initially, click on the heading and toggle the "Super league" option and press <kbd>Close</kbd>
+
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/ac904567-ddc1-43d9-b4b7-15663ede60ea)
+
 1. Click <kbd>Save</kbd> to ensure the changes are saved
 
 _NOTE: _If you're editing an existing super league tournament then press 'Click to edit details'.
