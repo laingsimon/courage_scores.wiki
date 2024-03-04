@@ -1,8 +1,8 @@
 To upload the results of a fixture follow the steps below.
 
-> To perform this action you'll need the _Manage Scores_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
-
 ## League fixtures 
+
+> To perform this action you'll need the _Manage Scores_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
 1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
@@ -24,6 +24,9 @@ Toggle the **Postponed** option to highlight that the results aren't yet availab
 If required (and permitted) a photo can be captured/uploaded of the score card for reference when entering the results in the future.
 
 ## Tournament fixtures
+> To perform this action you'll need the _Manage Tournaments_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
+
+
 1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/)
 1. Select the _appropriate division_
 1. Select the _appropriate season_
