@@ -9,8 +9,8 @@ Tournament fixtures can only be added to dates without league fixtures defined.
 1. Select the _appropriate season_
 1. Select the **Fixtures** tab
 1. Find the appropriate date, or click <kbd>Add date</kbd> to add a new date 
-1. Select a venue from the drop down
-1. Click <kbd>➕</kbd>
+1. Click <kbd>➕</kbd> next to the appropriate venue
+   - If the venue does not exist, use an existing one and change the address afterwards
 
 **Note:** Tournament fixtures can only be added to dates where there are no existing league fixtures.
 
