@@ -1,4 +1,4 @@
-To upload the results of a fixture follow the steps below.
+To setup a tournament fixture follow the steps below
 
 > To perform this action you'll need the _Manage Games_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
