@@ -15,7 +15,7 @@ The tournament will be setup as a league tournament initially, click on the head
 
 1. Click <kbd>Save</kbd> to ensure the changes are saved
 
-_NOTE: _If you're editing an existing super league tournament then press 'Click to edit details'.
+_NOTE:_ If you're editing an existing super league tournament then press 'Click to edit details'.
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/f6446936-a0d1-4931-b39a-98b1725f4ff3)
 
