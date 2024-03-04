@@ -33,6 +33,7 @@ Click on 'Click to edit matches' to allow selection of the players:
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/542f3e50-317b-4e7f-8dcf-9fcf4ec056ce)
 
 1. For each **player** for each team, press <kbd>➕</kbd>
+
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/420f5349-eed0-4837-9250-d8ad64dfe7a0)
 
 1. Select an individual player and press <kbd>Save</kdb>
