@@ -20,14 +20,18 @@ To setup a new season follow the steps below.
 
 1. Click <kbd>🗓️ Create Fixtures</kbd>
 1. Select a template that matches the appropriate number of divisions
+   - The system will highlight the compatibility of any template
+1. Click <kbd>Next</kbd>
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/2a52a36e-f4c9-4d74-86ea-c895f999dbb1)
 
+1. **Optionally** select any teams for the given mnemonics, otherwise leave the system to randomly assign them
 1. Click <kbd>Next</kbd>
    1. The system will propose the fixtures for the season and show them for review
 1. Click <kbd>Next</kbd>
    1. Review the proposed fixtures. The proposed fixtures are only visible on to you.
    1. The fixtures may differ if you run these steps again
+1. Click <kbd>Save all fixtures</kdb>
 1. Click <kbd>Next</kbd> to save all the fixtures
    1. Ensure you remain connected to the internet as the fixtures are created
    1. Once complete the fixtures will be immediately visible on the website
