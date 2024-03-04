@@ -8,7 +8,10 @@ To upload the results of a fixture follow the steps below.
 1. Select the _appropriate division_
 1. Select the _appropriate season_
 1. Select the **Fixtures** tab
-1. Select the appropriate fixture
+1. Click on the home-team for the appropriate fixture
+
+![image](https://github.com/laingsimon/courage_scores/assets/2243314/2ed8350e-4865-4b9a-8c04-2a349292c76c)
+
 1. Select the player/s for each leg and enter the scores
 1. Enter the man of the match values (if known)
 1. Enter any hi checks and 180s
