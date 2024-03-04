@@ -15,6 +15,7 @@ To setup a new season follow the steps below.
 1. Add any teams to the season as required
    1. Ensure that each team that share a venue have their addresses set to be the same
 1. Add notes to any dates where fixtures should NOT be created
+   - The notes can be deleted after the fixtures have been created if they're not needed long-term
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/5c93074c-0164-45a4-824c-ce5443c72a40)
 
