@@ -23,5 +23,6 @@ Once you have completed one of the actions above (6.i - 6.iv) the page will relo
 - Tournament venues _can_ be selected more than once
 - League fixtures can only be selected once (one home leg, one away leg)
 - "Qualifiers" represent knockout qualifiers (round 1)
+   - Qualifier fixtures allow teams to play any other team, outside of the normal league restrictions (only home/away legs)
 - Changes are only applied once you click <kbd>💾</kbd>/<kbd>➕</kbd>, etc. Changes are live immediately afterwards
 - Any fixtures can be removed clicking on the respective <kbd>🗑️</kbd> button, removals are live immediately
