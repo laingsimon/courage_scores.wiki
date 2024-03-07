@@ -27,6 +27,8 @@ The tournament will be setup as a league tournament initially, click on the head
    - **Host** enter the host team name
    - **Opponent** enter the opponent team name
    - **Gender** optionally select the gender for the fixture
+- Press <kbd>Close</kbd>
+- Press <kdb>Save</kdb> to ensure all the details are saved
 
 ### Run the draw
 Click on 'Click to edit matches' to allow selection of the players:
