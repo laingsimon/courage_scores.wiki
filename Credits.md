@@ -17,6 +17,5 @@
 - [Coveralls](https://coveralls.io/)
 
 ### Third parties
-- [DotNetZip](https://www.nuget.org/packages/DotNetZip/)
 - [Swagger](https://swagger.io/) & [Swashbuckle](https://www.nuget.org/packages/swashbuckle.aspnetcore.swagger/)
 - [ImageSharp](https://sixlabors.com/products/imagesharp/)
