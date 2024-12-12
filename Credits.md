@@ -9,6 +9,9 @@
 - [ASP.net](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-7.0)
 - [Node](https://nodejs.org/) & [npm](https://npmjs.com/)
 - [Bootstrap](https://getbootstrap.com/)
+- vitejs
+- eslint
+- typescript
 
 ### Testing
 - [Jest](https://jestjs.io/)
