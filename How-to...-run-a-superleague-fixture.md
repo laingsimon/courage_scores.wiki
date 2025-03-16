@@ -35,12 +35,13 @@ Click on 'Click to edit matches' to allow selection of the players:
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/542f3e50-317b-4e7f-8dcf-9fcf4ec056ce)
 
-1. For each **player** for each team, press <kbd>➕</kbd>
+1. For each **team**, press <kbd>➕</kbd>
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/420f5349-eed0-4837-9250-d8ad64dfe7a0)
 
-1. Select an individual player and press <kbd>Save</kdb>
-1. Repeat for each player in each team as per the draw
+1. Select each player and press <kbd>Save</kdb>
+1. Repeat for the opposing team as per the draw
+    1. Press <kbd>Add Players</kdb> to add any players that do not exist
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/770dd4a1-1188-42b0-8055-5c6942d04e61)
 
@@ -54,28 +55,15 @@ Click on 'Click to edit matches' to allow selection of the players:
 
 ### Record the results
 
-> To perform this action you'll need the _Record scores as they're played_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
+> To perform this action you'll need the following [permissions](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions):
+- Record scores as you go
+- Full screen
+- TBC
 
 1. Using a tablet or mobile phone, login as an appropriate user
 1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
-1. For each match press the <kbd>📊</kbd> icon for the appropriate match
+1. For each match press the <kbd>📊 Start scoring...</kbd> icon for the appropriate match
 
-Select the player who will play first
+The player who throws first will be preselected. Record the scores as they are thrown. At the end of the match the scores will be saved and the statistics will be presented. 
 
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/4c07ebd2-fe0a-4864-9b56-25c05aac7170)
-
-Enter each result as they're scored:
-
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/ec6dc5bb-53b9-4e2c-8072-5a60fc16801c)
-
-Press <kbd>Undo</kbd> if the score needs to be corrected, enter the correct score and number of darts again.
-
-#### Checkout
-
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/3c11a8a1-b7c9-48dc-8473-fd127265347e)
-
-1. Enter the score and press the appropriate button below:
-1. 📌 for a 1 dart checkout (game shot)
-   - e.g. 26 & 📌 for scoring D13 with the first dart
-1. 💥💥 for a 2 dart bust (enter the appropriate score also)
-   - e.g. 41 & 💥💥 for scoring 13 then 18
+Press <kdb>Close</kdb> to close the statistics and start the next match.
