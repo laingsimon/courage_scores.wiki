@@ -41,7 +41,7 @@ Click on 'Click to edit matches' to allow selection of the players:
 
 1. Select each player and press <kbd>Save</kdb>
 1. Repeat for the opposing team as per the draw
-    1. Press <kbd>Add Players</kdb> to add any players that do not exist
+  1. Press <kbd>Add Players</kdb> to add any players that do not exist
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/770dd4a1-1188-42b0-8055-5c6942d04e61)
 
