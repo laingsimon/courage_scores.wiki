@@ -54,8 +54,10 @@ Click on 'Click to edit matches' to allow selection of the players:
 
 > To perform this action you'll need the following [permissions](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions):
 - Record scores as you go
-- Full screen
-- TBC
+- Score results in full screen
+- Input results?
+- Enter tournament results?
+- 
 
 1. Using a tablet or mobile phone, login as an appropriate user
 1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
