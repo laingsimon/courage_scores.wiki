@@ -38,8 +38,8 @@ Click on 'Click to edit matches' to allow selection of the players:
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/420f5349-eed0-4837-9250-d8ad64dfe7a0)
 
-1. Select each player and press <kbd>Save</kdb>
-1. Repeat for the opposing team as per the draw, press **Add Players** to add any players that do not exist
+1. Select each player and press <kbd>Save</kbd>
+1. Repeat for the opposing team as per the draw, press <kbd>Add Players</kbd> to add any players that do not exist
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/770dd4a1-1188-42b0-8055-5c6942d04e61)
 
@@ -48,7 +48,7 @@ Click on 'Click to edit matches' to allow selection of the players:
 
 ![image](https://github.com/laingsimon/courage_scores/assets/2243314/6dbed509-359d-4990-bd66-f17c4a0e171e)
 
-1. Press <kdb>Close</kdb>
+1. Press <kbd>Close</kbd>
 
 ### Record the results
 
@@ -59,8 +59,8 @@ Click on 'Click to edit matches' to allow selection of the players:
 
 1. Using a tablet or mobile phone, login as an appropriate user
 1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
-1. For each match press the <kbd>📊 Start scoring...</kbd> icon for the appropriate match
+1. For each match press the <kbd>Start scoring...</kbd> icon for the appropriate match
 
 The player who throws first will be preselected. Record the scores as they are thrown. At the end of the match the scores will be saved and the statistics will be presented. 
 
-Press <kdb>Close</kdb> to close the statistics and start the next match.
+Press <kbd>Close</kbd> to close the statistics and start the next match.
