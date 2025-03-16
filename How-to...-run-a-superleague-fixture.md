@@ -53,9 +53,9 @@ Click on 'Click to edit matches' to allow selection of the players:
 ### Record the results
 
 > To perform this action you'll need the following [permissions](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions):
-- Record scores as you go
-- Score results in full screen
-- Enter tournament results
+- **Record scores as you go** - mandatory
+- **Enter tournament results** - mandatory
+- **Score results in full screen** - ideally
 
 1. Using a tablet or mobile phone, login as an appropriate user
 1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
