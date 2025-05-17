@@ -10,45 +10,21 @@ To setup a superleague fixture and record the results follow the steps below
 1. Click <kbd>➕</kbd> next to the appropriate tournament venue
 1. **If required, create multiple fixtures one per board.**
 
-The tournament will be setup as a league tournament initially, click on the heading and toggle the "Super league" option and press <kbd>Close</kbd>
-
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/ac904567-ddc1-43d9-b4b7-15663ede60ea)
-
-1. Click <kbd>Save</kbd> to ensure the changes are saved
-
 ### Setup the fixture
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/d541de61-d1e0-4ffe-9811-bdc6fbb7acbf)
-- Enter the properties in the dialog as appropriate:
-   - **Address** enter the address/venue
-   - **Type** enter the number of the board if there are multiple boards
-   - **Notes** enter any notes to include on the print out, for example the name of the board
-   - **Division** set to "Super League" (if available) - to ensure it doesn't appear on the league fixture list
-   - **Best of** change to the appropriate number
-   - **Host** enter the host team name
-   - **Opponent** enter the opponent team name
-   - **Gender** optionally select the gender for the fixture
-- Press <kbd>Close</kbd>
 
-### Run the draw
-Click on 'Click to edit matches' to allow selection of the players:
+![1000009136](https://github.com/user-attachments/assets/d6b7e719-c921-4f85-8ce4-d86571987158)
 
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/542f3e50-317b-4e7f-8dcf-9fcf4ec056ce)
+1. Enter the name of the board
+2. Select the host team
+3. Select the opponent team
+4. Select the first home player
+5. Select the first away player
 
-1. For each **team**, press <kbd>➕</kbd>
+If a player doesn't exist, select Add Players. In the dialog enter one name on each line and then press Add Players, all players will be created immediately.
 
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/420f5349-eed0-4837-9250-d8ad64dfe7a0)
+Repeat steps 4 and 5 as needed for each match on this board. All changes are saved immediately.
 
-1. Select each player and press <kbd>Save</kbd>
-1. Repeat for the opposing team as per the draw, press <kbd>Add Players</kbd> to add any players that do not exist
-
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/770dd4a1-1188-42b0-8055-5c6942d04e61)
-
-1. Select the home and away player for the first match and press <kbd>➕</kbd>
-1. Repeat for all the matches in the draw
-
-![image](https://github.com/laingsimon/courage_scores/assets/2243314/6dbed509-359d-4990-bd66-f17c4a0e171e)
-
-1. Press <kbd>Close</kbd>
+Press <kbd>🗑️</kbd> to delete a match. Press <kbd>✏️</kbd> to edit the name of a player if incorrectly entered.
 
 ### Record the results
 
