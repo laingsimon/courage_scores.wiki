@@ -11,4 +11,4 @@ To create, edit and delete teams follow these steps
 
 To move a team between divisions, change the division option.
 
-Changes are applied to the team in that season only. Historical data is unaffected. Future seasons will copy this data when created.
+Changes are applied to the team in that season only. Historical data is unaffected. Future seasons can copy this data when created.
