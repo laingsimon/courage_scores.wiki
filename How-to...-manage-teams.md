@@ -1,4 +1,4 @@
-Create edit and delete teams follow these steps 
+To create, edit and delete teams follow these steps 
 
 > To perform this action you'll need the _Manage Teams_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
