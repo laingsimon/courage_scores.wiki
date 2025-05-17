@@ -49,6 +49,8 @@ https://courageleague.azurewebsites.net/live/superleague
 
 You will see all of the tournament boards you have created.
 
+![1000009139](https://github.com/user-attachments/assets/d59cc816-7e79-412e-8715-7d23a79823dd)
+
 If you are logged in, the matches and results will update automatically otherwise you may need to presa refresh.
 
 Live scores will be shown if permitted and possible for the tournament and given the capability of the TV and the way the scores are entered.
