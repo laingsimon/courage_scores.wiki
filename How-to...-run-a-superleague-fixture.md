@@ -22,6 +22,8 @@ To setup a superleague fixture and record the results follow the steps below
 
 If a player doesn't exist, select Add Players. In the dialog enter one name on each line and then press Add Players, all players will be created immediately.
 
+![1000009141](https://github.com/user-attachments/assets/36e39a7c-bfb4-44ff-9525-1adedbe556d9)
+
 Repeat steps 4 and 5 as needed for each match on this board. All changes are saved immediately.
 
 Press <kbd>🗑️</kbd> to delete a match. Press <kbd>✏️</kbd> to edit the name of a player if incorrectly entered.
