@@ -20,7 +20,7 @@ To setup a superleague fixture and record the results follow the steps below
 4. Select the first home player
 5. Select the first away player
 
-If a player doesn't exist, select Add Players. In the dialog enter one name on each line and then press Add Players, all players will be created immediately.
+If a player doesn't exist, select <kbd>Add Players</kbd>. In the dialog enter one name on each line and then press Add Players, all players will be created immediately.
 
 ![1000009141](https://github.com/user-attachments/assets/36e39a7c-bfb4-44ff-9525-1adedbe556d9)
 
