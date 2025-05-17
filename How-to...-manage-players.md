@@ -1,4 +1,4 @@
-To added, edit or delete players follow these steps
+To add, edit or delete players follow these steps
 
 > To perform this action you'll need the _Manage Players_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
