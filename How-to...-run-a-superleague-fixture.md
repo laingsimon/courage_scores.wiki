@@ -40,3 +40,15 @@ Press <kbd>🗑️</kbd> to delete a match. Press <kbd>✏️</kbd> to edit the 
 The player who throws first will be preselected. Record the scores as they are thrown. At the end of the match the scores will be saved and the statistics will be presented. 
 
 Press <kbd>Close</kbd> to close the statistics and start the next match.
+
+
+### Live results
+On a TV or other appropriate device, go to the following address. You will need to login as an appropriate user for live results to be shown.
+
+https://courageleague.azurewebsites.net/live/superleague
+
+You will see all of the tournament boards you have created.
+
+If you are logged in, the matches and results will update automatically otherwise you may need to presa refresh.
+
+Live scores will be shown if permitted and possible for the tournament and given the capability of the TV and the way the scores are entered.
