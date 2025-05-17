@@ -11,4 +11,4 @@ To add, edit or delete players follow these steps
 
 To add a player add the player to a score card when entering the results of a fixture. The leg drop down will show a "Add Player..." option.
 
-Changes are applied to the player in that season only. Historical data is unaffected. Future seasons will copy these updates when created.
+Changes are applied to the player in that season only. Historical data is unaffected. Future seasons can copy these updates when created.
