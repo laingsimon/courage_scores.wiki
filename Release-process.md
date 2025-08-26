@@ -1,6 +1,6 @@
-Each release to production should be associated with a milestone. Milestones should be marked in vX.Y.Z (semver) format.
+Each release to production should be associated with a milestone. Milestones should be marked in vX.Y.Z (semver) format. The milestone should be created and associated to pull requests and issues as they are merged into `main`.
 
-The pull request from `main` to `release` should be tagged to the same milestone. When the pull request is merged the milestone should be closed. 
+The pull request from `main` to `release` should be tagged to the same milestone. When the pull request is merged the milestone should be closed. The milestone should be closed automatically as the release branch is merged.
 
 The pull request from `main` to `release` should explain the changes and bug fixes being released. References to the tickets should be included in the description for tracking.
 
@@ -9,7 +9,7 @@ Releases are automated by GitHub and take approx 10 minutes to complete. The mer
 The `main` branch should always be mergable to `release`, allowing for continuous deployment and rapid fixes to any issues.
 
 ### Testing process
-Each change should be tested via [a deployment of its feature branch](https://couragescoresdev.azurewebsites.net) before meeting to `main`. Once everything has been tested, and unit tests updated it can be merged to `main`. Once merged to `main` the feature and other changes in `main` will be redeployed to [the UAT environment](https://couragescores.azurewebsites.net). 
+Each change should be tested via [a deployment of its feature branch](https://couragescoresdev.azurewebsites.net) before merging to `main`. Once everything has been tested, and unit tests updated it can be merged to `main`. Once merged to `main` the feature and other changes in `main` will be redeployed to [the UAT environment](https://couragescores.azurewebsites.net). 
 
 The set of changes should be tested with production like data in UAT before it is allowed to be merged to `release`.
 
