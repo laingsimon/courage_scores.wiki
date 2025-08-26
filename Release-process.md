@@ -9,7 +9,7 @@ Releases are automated by GitHub and take approx 10 minutes to complete. The mer
 The `main` branch should always be mergable to `release`, allowing for continuous deployment and rapid fixes to any issues.
 
 ### Testing process
-Each change should be tested via [a deployment of its feature branch](https://couragescoresdev.azurewebsites.net) before merging to `main`. Once everything has been tested, and unit tests updated it can be merged to `main`. Once merged to `main` the feature and other changes in `main` will be redeployed to [the UAT environment](https://couragescores.azurewebsites.net). 
+Each change should be tested via [a deployment of its feature branch](https://couragescoresdev.azurewebsites.net) before merging to `main`. Once everything has been tested, and unit tests updated it can be merged to `main`. Once merged to `main` the feature and other changes in `main` will be redeployed to [the UAT environment](https://courageleagueuat.azurewebsites.net). 
 
 The set of changes should be tested with production like data in UAT before it is allowed to be merged to `release`.
 
