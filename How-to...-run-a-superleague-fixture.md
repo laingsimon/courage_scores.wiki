@@ -56,7 +56,10 @@ You will see all of the tournament boards you have created.
 If you are logged in, the matches and results will update automatically otherwise you may need to press refresh.
 
 Live scores will be shown if:
-- the logged in user is permitted 
-- possible for the tournament
-- given the capability of the TV
+- the logged in user has been given the 'Live scores' permission
+- the TV is capable of subscribing to live scores, see below
 - if the service isn't overloaded
+
+### Supported TVs
+- Fire stick/Fire TV - with silk browser
+- Samsung TVs with built in browser
