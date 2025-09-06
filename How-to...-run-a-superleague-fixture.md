@@ -47,7 +47,9 @@ Press <kbd>Close</kbd> to close the statistics and start the next match.
 ### Live results
 On a TV or other appropriate device, go to the following address. You will need to login as an appropriate user for live results to be shown.
 
-https://courageleague.azurewebsites.net/live/superleague
+Both links are identical, first one is shorter to make it a easier to enter into a TV.
+- https://bit.ly/3JOTs6T
+- https://courageleague.azurewebsites.net/live/superleague
 
 You will see all of the tournament boards you have created.
 
