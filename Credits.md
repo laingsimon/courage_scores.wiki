@@ -12,7 +12,6 @@
 - [Vite](https://vite.dev/)
 - [eslint](https://eslint.org/)
 - [Typescript](https://www.typescriptlang.org/)
-- [NewtonsoftJson](https://www.newtonsoft.com/json)
 
 ### Testing
 - [Jest](https://jestjs.io/)
@@ -24,3 +23,4 @@
 ### Third parties
 - [Swagger](https://swagger.io/) & [Swashbuckle](https://www.nuget.org/packages/swashbuckle.aspnetcore.swagger/)
 - [ImageSharp](https://sixlabors.com/products/imagesharp/)
+- [NewtonsoftJson](https://www.newtonsoft.com/json)
