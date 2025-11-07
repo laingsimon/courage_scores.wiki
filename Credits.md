@@ -18,6 +18,7 @@
 - [NUnit](https://nunit.org/)
 - [Moq](https://github.com/moq/moq4)
 - [Coveralls](https://coveralls.io/)
+- [Playwright](https://playwright.dev/)
 
 ### Third parties
 - [Swagger](https://swagger.io/) & [Swashbuckle](https://www.nuget.org/packages/swashbuckle.aspnetcore.swagger/)
