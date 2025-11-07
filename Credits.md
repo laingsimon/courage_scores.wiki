@@ -12,6 +12,7 @@
 - [Vite](https://vite.dev/)
 - [eslint](https://eslint.org/)
 - [Typescript](https://www.typescriptlang.org/)
+- [NewtonsoftJson](https://www.newtonsoft.com/json)
 
 ### Testing
 - [Jest](https://jestjs.io/)
