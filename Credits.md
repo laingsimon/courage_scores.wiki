@@ -23,4 +23,4 @@
 ### Third parties
 - [Swagger](https://swagger.io/) & [Swashbuckle](https://www.nuget.org/packages/swashbuckle.aspnetcore.swagger/)
 - [ImageSharp](https://sixlabors.com/products/imagesharp/)
-- [NewtonsoftJson](https://www.newtonsoft.com/json)
+- [Newtonsoft.Json](https://www.newtonsoft.com/json)
