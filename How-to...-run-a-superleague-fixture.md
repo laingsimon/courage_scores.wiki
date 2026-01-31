@@ -39,9 +39,9 @@ Press <kbd>🗑️</kbd> to delete a match. Press <kbd>✏️</kbd> to edit the 
 1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
 1. For each match press the <kbd>Start scoring...</kbd> icon for the appropriate match
 
-The player who throws first will be preselected. Record the scores as they are thrown. At the end of the match the scores will be saved and the statistics will be presented. 
+The player who throws first will be preselected. Record the scores as they are thrown. At the end of the match the scores will be saved and you can start a new match.
 
-Press <kbd>Close</kbd> to close the statistics and start the next match.
+Press the button for the match to see the statistics for the match.
 
 
 ### Live results
