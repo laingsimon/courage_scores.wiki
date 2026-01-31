@@ -50,7 +50,7 @@ On a TV or other appropriate device, go to the following address. You will need 
 Both links are identical, first one is shorter to make it a easier to enter into a TV.
 - https://bit.ly/3JOTs6T
 - https://courageleague.azurewebsites.net/live/superleague
-- For assistance controlling the TV address use this address (you'll be able to scan a qr code on your phone to control the TV browser)
+- For assistance controlling the TV address use this link (you'll be able to scan a qr code on your phone to control the TV browser)
     - https://bit.ly/4bodpxf
 
 You will see all of the tournament boards you have created.
