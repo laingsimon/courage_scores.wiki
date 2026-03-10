@@ -2,6 +2,12 @@ To setup a superleague fixture and record the results follow the steps below
 
 > To perform this action you'll need the _Manage Tournament_ and _Record scores as they're played_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
 
+Here's a brief video showing how to setup one of the boards, rinse and repeat for the other
+
+https://github.com/user-attachments/assets/a98dc952-3e43-46a1-bd76-599690d28f14
+
+
+
 1. [Login](https://courageleague.azurewebsites.net/data/api/Account/Login/?redirectUrl=https%3A%2F%2Fcourageleague.azurewebsites.net%2Ffixtures%2FSuper%2520League%252024-25%2F%3Fdivision%3DSuper%2520League)
 1. Select the "Super League" division
 1. Select the _appropriate superleague season_
