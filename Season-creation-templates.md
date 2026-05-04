@@ -1,6 +1,6 @@
 # 5-6 teams
 
-## For teams with the same venue use
+## For 2 teams with the same venue use
 - 1 & 4
 - 2 & 5
 - 3 & 6
@@ -81,7 +81,7 @@
 
 # 7-8 teams
 
-## For teams with the same venue use
+## For 2 teams with the same venue use
 - 1 & 5
 - 2 & 6
 - 4 & 7
@@ -205,7 +205,7 @@
 
 # 9-10 teams
 
-## For teams with the same venue use
+## For 2 teams with the same venue use
 - 1 & 6
 - 2 & 7
 - 3 & 8
