@@ -84,6 +84,8 @@
 ## For teams with the same venue use
 - 2 & 6
 - 1 & 5
+- 4 & 8
+- 3 & 7
 
 ### Week 1
 | home | away |
