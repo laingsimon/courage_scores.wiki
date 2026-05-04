@@ -84,8 +84,8 @@
 ## For teams with the same venue use
 - 1 & 5
 - 2 & 6
-- 4 & 8
-- 3 & 7
+- 4 & 7
+- 3 & 8
 
 ### Week 1
 | home | away |
@@ -204,6 +204,13 @@
 ---
 
 # 9-10 teams
+
+## For teams with the same venue use
+- 1 & 6
+- 2 & 7
+- 3 & 8
+- 4 & 9
+- 5 & 10
 
 ### Week 1
 | home | away |
