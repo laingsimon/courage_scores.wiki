@@ -1,4 +1,4 @@
-# 6 teams
+# 5-6 teams
 
 ## For teams with the same venue use
 - 1 & 4
@@ -79,7 +79,7 @@
 
 ---
 
-# 7 or 8 teams
+# 7-8 teams
 
 ## For teams with the same venue use
 - 2 & 6
@@ -201,7 +201,7 @@
 
 ---
 
-# 9 or 10 teams
+# 9-10 teams
 
 ### Week 1
 | home | away |
