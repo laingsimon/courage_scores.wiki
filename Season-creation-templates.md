@@ -82,8 +82,8 @@
 # 7-8 teams
 
 ## For teams with the same venue use
-- 2 & 6
 - 1 & 5
+- 2 & 6
 - 4 & 8
 - 3 & 7
 
