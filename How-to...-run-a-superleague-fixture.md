@@ -42,7 +42,7 @@ Press <kbd>🗑️</kbd> to delete a match. Press <kbd>✏️</kbd> to edit the 
 1. Enter the name of the board and press <kbd>Create session</kbd>
 1. On a mobile phone, login with an administrator account 
 1. Scan the qr code and follow the instructions 
-1. When prompted select **Tablet for the access level**
+1. When prompted select **Tablet** for the access level
 1. Return to the tablet, which should login automatically
 1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
 1. For each match press the <kbd>Start scoring...</kbd> icon for the appropriate match
@@ -58,19 +58,19 @@ On a TV or other appropriate device, go to the following address. You will need 
 Both links are identical, first one is shorter to make it a easier to enter into a TV.
 - https://bit.ly/3JOTs6T
 - https://courageleague.azurewebsites.net/live/superleague
-- For assistance controlling the TV address use this link (you'll be able to scan a qr code on your phone to control the TV browser)
-    - https://bit.ly/4bodpxf
 
 You will see all of the tournament boards you have created.
 
 ![1000009139](https://github.com/user-attachments/assets/d59cc816-7e79-412e-8715-7d23a79823dd)
 
-If you are logged in, the matches and results will update automatically otherwise you may need to press refresh.
+To see scores as they're thrown, you'll need to login as follows
 
-Live scores will be shown if:
-- the logged in user has been given the 'Live scores' permission
-- the TV is capable of subscribing to live scores, see below
-- if the service isn't overloaded
+1. Go to the website and press **Login**
+1. Select <kbd>Service account</kbd>
+1. Enter the name for the TV and press <kbd>Create session</kbd>
+1. On a mobile phone, login with an administrator account 
+1. Scan the qr code and follow the instructions 
+1. When prompted select **TV** for the access level
 
 ### Supported TVs
 - Fire stick/Fire TV - with silk browser
