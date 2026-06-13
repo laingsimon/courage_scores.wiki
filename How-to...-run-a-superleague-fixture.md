@@ -67,6 +67,7 @@ You will see all of the tournament boards you have created.
 1. On a mobile phone, login with an administrator account 
 1. Scan the qr code and follow the instructions 
 1. When prompted select **Superleague TV** for the access level
+1. The TV should login automatically and display live results
 
 ### Supported TVs
 - Fire stick/Fire TV - with silk browser
