@@ -36,7 +36,7 @@ Press <kbd>🗑️</kbd> to delete a match. Press <kbd>✏️</kbd> to edit the 
 
 > To perform this action you'll need login to the tablet.
 1. Go to the website and press **Login**
-1. Select <kbd>Service account</kbd>
+1. Select <kbd>📺 New service account session</kbd>
 1. Enter the name of the board and press <kbd>Create session</kbd>
 1. On a mobile phone, login with an administrator account 
 1. Scan the qr code and follow the instructions 
@@ -51,9 +51,7 @@ Press the button for the match to see the statistics for the match.
 
 
 ### Live results
-On a TV or other appropriate device, go to the following address.
-
-Both links are identical, first one is shorter to make it a easier to enter into a TV.
+On a TV or other appropriate device, go to the following address. Both links are identical, first one is shorter to make it a easier to enter into a TV.
 - https://bit.ly/3JOTs6T
 - https://courageleague.azurewebsites.net/live/superleague
 
@@ -63,8 +61,8 @@ You will see all of the tournament boards you have created.
 
 **To see scores as they're thrown, you'll need to login as follows**
 
-1. Go to the website and press **Login**
-1. Select <kbd>Service account</kbd>
+1. Press **Login**
+1. Select <kbd>📺 New service account session</kbd>
 1. Enter a name for the TV and press <kbd>Create session</kbd>
 1. On a mobile phone, login with an administrator account 
 1. Scan the qr code and follow the instructions 
