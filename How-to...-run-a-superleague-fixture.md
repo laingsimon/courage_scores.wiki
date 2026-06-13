@@ -42,7 +42,7 @@ Press <kbd>🗑️</kbd> to delete a match. Press <kbd>✏️</kbd> to edit the 
 1. Enter the name of the board and press <kbd>Create session</kbd>
 1. On a mobile phone, login with an administrator account 
 1. Scan the qr code and follow the instructions 
-1. When prompted select **Tablet** for the access level
+1. When prompted select **Superleague Tablet** for the access level
 1. Return to the tablet, which should login automatically
 1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
 1. For each match press the <kbd>Start scoring...</kbd> icon for the appropriate match
@@ -70,7 +70,7 @@ To see scores as they're thrown, you'll need to login as follows
 1. Enter the name for the TV and press <kbd>Create session</kbd>
 1. On a mobile phone, login with an administrator account 
 1. Scan the qr code and follow the instructions 
-1. When prompted select **TV** for the access level
+1. When prompted select **Superleague TV** for the access level
 
 ### Supported TVs
 - Fire stick/Fire TV - with silk browser
