@@ -36,12 +36,14 @@ Press <kbd>🗑️</kbd> to delete a match. Press <kbd>✏️</kbd> to edit the 
 
 ### Record the results
 
-> To perform this action you'll need the following [permissions](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions):
-- **Record scores as you go** - mandatory
-- **Enter tournament results** - mandatory
-- **Score results in full screen** - suggested
-
-1. Using a tablet or mobile phone, login as an appropriate user
+> To perform this action you'll need login to the tablet.
+1. Go to the website and press **Login**
+1. Select <kbd>Service account</kbd>
+1. Enter the name of the board and press <kbd>Create session</kbd>
+1. On a mobile phone, login with an administrator account 
+1. Scan the qr code and follow the instructions 
+1. When prompted select **Tablet for the access level**
+1. Return to the tablet, which should login automatically
 1. Open the superleague fixture (remember to select the appropriate fixture if multiple boards are in use)
 1. For each match press the <kbd>Start scoring...</kbd> icon for the appropriate match
 
