@@ -1,7 +1,5 @@
 To setup a superleague fixture and record the results follow the steps below
 
-> To perform this action you'll need the _Manage Tournament_ and _Record scores as they're played_ [permission](https://github.com/laingsimon/courage_scores/wiki/How-to...-Manage-permissions)
-
 Here's a brief video showing how to setup one of the boards, rinse and repeat for the other
 
 https://github.com/user-attachments/assets/a98dc952-3e43-46a1-bd76-599690d28f14
