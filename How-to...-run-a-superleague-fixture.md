@@ -53,7 +53,7 @@ Press the button for the match to see the statistics for the match.
 
 
 ### Live results
-On a TV or other appropriate device, go to the following address. You will need to login as an appropriate user for live results to be shown.
+On a TV or other appropriate device, go to the following address.
 
 Both links are identical, first one is shorter to make it a easier to enter into a TV.
 - https://bit.ly/3JOTs6T
@@ -63,7 +63,7 @@ You will see all of the tournament boards you have created.
 
 ![1000009139](https://github.com/user-attachments/assets/d59cc816-7e79-412e-8715-7d23a79823dd)
 
-To see scores as they're thrown, you'll need to login as follows
+**To see scores as they're thrown, you'll need to login as follows**
 
 1. Go to the website and press **Login**
 1. Select <kbd>Service account</kbd>
