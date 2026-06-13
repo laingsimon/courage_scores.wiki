@@ -67,7 +67,7 @@ To see scores as they're thrown, you'll need to login as follows
 
 1. Go to the website and press **Login**
 1. Select <kbd>Service account</kbd>
-1. Enter the name for the TV and press <kbd>Create session</kbd>
+1. Enter a name for the TV and press <kbd>Create session</kbd>
 1. On a mobile phone, login with an administrator account 
 1. Scan the qr code and follow the instructions 
 1. When prompted select **Superleague TV** for the access level
